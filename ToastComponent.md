@@ -1,0 +1,1 @@
+The Toast Component is the representation of a single Toast
