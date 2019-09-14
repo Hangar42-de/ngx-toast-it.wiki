@@ -3,9 +3,9 @@ The ToastItService is the api of the plugin.
 Each interaction with the plugin should happen by using the ToastItService.
 
 ### API
-`public setConfig(config: ToastConfig)` : enables you to update the Config of the Plugin by passing a ToastConfigObject
+`public setConfig(config: ToastConfig)` : enables you to update the [ToastConfig](https://github.com/Hangar42-de/ngx-toast-it/wiki/ToastModel) of the Plugin
 
-`public createToast(toast: Toast)` : enables you to create a Toast by passing a ToastObject
+`public createToast(toast: Toast)` : enables you to create a Toast by passing a [ToastObject](https://github.com/Hangar42-de/ngx-toast-it/wiki/ToastModel)
 
 `public deleteToast(id: number)` : !NOT IMPLEMENTED YET! clears a specific toast by id
 
