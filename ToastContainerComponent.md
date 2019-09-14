@@ -1,8 +1,5 @@
 The ToastContainerComponent is the connection between the [ToastItService](https://github.com/Hangar42-de/ngx-toast-it/wiki/ToastItService) and the final [ToastComponent](https://github.com/Hangar42-de/ngx-toast-it/wiki/ToastComponent)
 
-
-holds the source of truth
-
 ### Communication
 The ToastContainerComponent subscribes to the `activeConfig$` and the `activeToasts$` Observable of the [ToastItService](https://github.com/Hangar42-de/ngx-toast-it/wiki/ToastItService)
 * on update of `activeToasts$` it adds the Toast to its own `this.activeToasts$` Observable
