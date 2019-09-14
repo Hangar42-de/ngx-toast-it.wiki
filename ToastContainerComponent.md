@@ -1,0 +1,1 @@
+The ToastContainerComponent instances the [ToastComponent](https://github.com/Hangar42-de/ngx-toast-it/wiki/ToastComponent)
